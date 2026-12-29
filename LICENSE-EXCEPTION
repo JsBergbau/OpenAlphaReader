@@ -1,0 +1,26 @@
+Additional permission under GNU GPL version 3 section 7
+
+The copyright holders of OpenAlphaReader grant permission to convey a
+combined work in which OpenAlphaReader (or a modified version of it) is
+linked or combined with the following components (or modified versions
+thereof), under their respective applicable licenses:
+
+ * BTstack under the applicable Raspberry Pi / BlueKitchen license;
+ * the CYW43 driver and its associated radio firmware under the applicable
+   Raspberry Pi / George Robotics and original firmware license terms.
+
+This permission is limited to combinations distributed in compliance with
+the licenses of those components, including their hardware restrictions
+where applicable. It does not change those components' licenses, grant
+rights in them, or apply to other non-GPL-compatible libraries.
+
+For conveyance in non-source form, the Corresponding Source of the covered
+work and the source of the library parts used in the combination must be
+provided as required by the GPL and the applicable library licenses.
+Original third-party firmware blobs remain subject to the terms under
+which their copyright holders distribute them.
+
+All other terms of GNU GPL version 3 apply to the OpenAlphaReader covered
+work. This additional permission may be removed in accordance with
+section 7 of the GPL. It applies only to portions of OpenAlphaReader for
+which its copyright holders can grant this permission.
