@@ -59,23 +59,33 @@ Beim hier verwendeten WCMCU-101-Modul wurden folgende Kontakte durch Lötbrücke
 - COM und GND
 - OUT und 1M zur Nutzung des internen 1-MΩ-Rückkopplungswiderstands
 
-![Lötbrücken auf der Rückseite des OPT101-Moduls](docs/opt101-loetbruecken-rueckseite.webp)
+<a href="docs/opt101-loetbruecken-rueckseite.webp">
+  <img src="docs/opt101-loetbruecken-rueckseite.webp" width="300" alt="Lötbrücken auf der Rückseite des OPT101-Moduls">
+</a>
 
-![Lötbrücke zwischen OUT und 1M auf der Vorderseite](docs/opt101-loetbruecke-vorderseite.webp)
+<a href="docs/opt101-loetbruecke-vorderseite.webp">
+  <img src="docs/opt101-loetbruecke-vorderseite.webp" width="200" alt="Lötbrücke zwischen OUT und 1M">
+</a>
 
 Der 100-nF-Abblockkondensator (Aufschrift 104) wurde direkt auf der Rückseite des Moduls zwischen VCC und GND angelötet. Er dient der Stabilisierung der Versorgungsspannung und ist nicht Bestandteil des zuvor beschriebenen RC-Tiefpasses. Das Modul hat zwar bei C2 einen Anschluss für einen Kondensator. Allerdings sind die Kontakte nicht sehr fest und mir ermittelt dem Kondensator ausgerissen. Wenn man diesen verwendet, dann sollte man einen SMD Kondensator verwenden.
 
-![Angelöteter 100-nF-Abblockkondensator](docs/opt101-abblockkondensator.webp)
+<a href="docs/opt101-abblockkondensator.webp">
+  <img src="docs/opt101-abblockkondensator.webp" width="300" alt="Angelöteter 100-nF-Abblockkondensator">
+</a>
 
 Zur Abschirmung gegen elektromagnetische Störungen kann der Sensor mit Alufolie umwickelt werden. Vorher wurde das Modul mit Malerkrepp umwickelt, um Kurzschlüsse zwischen der leitfähigen Alufolie und den elektrischen Kontakten zu vermeiden.
 
 Der COM-Pin wurde bewusst nach außen gebogen. Da dieser über die Lötbrücke mit GND verbunden ist, dient er als Kontaktfläche für die Alufolie und verbindet die Abschirmung mit der Sensormasse. Die Alufolie darf keine anderen elektrischen Kontakte berühren. Das optische Empfangsfenster muss frei bleiben.
 
-![Mit Malerkrepp isolierter OPT101 mit freiliegendem Empfangsfenster](docs/opt101-isolierung.webp)
+<a href="docs/opt101-isolierung.webp">
+  <img src="docs/opt101-isolierung.webp" width="200" alt="Mit Malerkrepp isolierter OPT101">
+</a>
 
 Zur Befestigung an der Pumpe eignet sich beispielsweise Klettband von der Rolle. Damit lässt sich der Sensor ohne dauerhafte Veränderung der Pumpe vor dem optischen Sendefenster fixieren und bei Bedarf wieder entfernen.
 
-![Montage des abgeschirmten Sensors an einer Grundfos-ALPHA-Pumpe mit Klettband](docs/openalphareader-montage-pumpe.webp)
+<a href="docs/openalphareader-montage-pumpe.webp">
+  <img src="docs/openalphareader-montage-pumpe.webp" width="350" alt="Montage des abgeschirmten Sensors an der Pumpe mit Klettband">
+</a>
 
 Der Raspberry Pi Pico 2 W wurde zum einfachen mechanischen Schutz mit Bondage Tape umwickelt. Diese selbsthaftende Kunststofffolie kommt ohne Klebstoff aus und lässt sich rückstandsfrei entfernen. Sie dient hier als Schutz vor einem versehentlichen Kurzschluss durch Berührungen mit Metall.
 
