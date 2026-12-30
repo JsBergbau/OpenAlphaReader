@@ -17,6 +17,12 @@ OpenAlphaReader ist ein lokaler, quelloffener optischer Leser für kompatible Gr
 
 Die Kompatibilität hängt vom optischen 88-Byte-Telegrammformat ab. Nicht jedes ALPHA-Modell und nicht jede App für den Originalreader wird zwangsläufig unterstützt. Es handelt sich um ein eigenständiges Projekt, nicht um ein Grundfos-Produkt. 
 
+
+
+<a href="docs/Screenshot-OpenAlphaReader.webp">
+  <img src="docs/Screenshot-OpenAlphaReader.webp" width="400" alt="Screenshot von OpenAlphaReader">
+</a>
+
 ## Hardware
 
 - Raspberry Pi Pico 2 W (RP2350, 4 MB Flash; ARM-Build)
